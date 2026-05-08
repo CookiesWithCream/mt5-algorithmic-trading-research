@@ -1,0 +1,2 @@
+trades,wins,losses,win_rate_pct,final_balance,net_profit,max_drawdown_money,max_drawdown_pct,max_consecutive_losses,average_trade_return_pct,median_trade_return_pct,largest_win_return_pct,largest_loss_return_pct
+621,221,400,35.5877616747182,8264.89,7264.889999999999,2436.76,29.5400296520431,13,0.3899508114218843,-1.1588667010650668,17.924658598484193,-2.1666695515206067
